@@ -1,7 +1,7 @@
 <!-- Profile README for n3koBomb -->
 
 <h1 align="center">Hey, I’m ニコライ 👋</h1>
-<h3 align="center">Systems integration apprentice · Web tinkerer · Bug negotiator</h3>
+<h3 align="center">Web tinkerer · Linux enthusiast · Bug negotiator</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;size=20&amp;pause=1500&amp;color=70F0B5&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=60&amp;lines=Building%20useful%20web%20apps;Negotiating%20with%20Linux;It%20worked%20until%20I%20improved%20it;%F0%9F%8D%9C%20Fueled%20by%20tea%20and%20curiosity" alt="Building useful web apps. Negotiating with Linux. It worked until I improved it. Fueled by Tea and curiosity" />
@@ -32,7 +32,7 @@
 
 | Project | What I’m working on | Website |
 | --- | --- | --- |
-| 🚋 **LinienBlick** | An early-stage Düsseldorf transit project for documenting experienced ticket inspections by place, time, and line. Exploring GTFS data for route context and future statistics. Public transport has lore; I want structured data. | Current unavailable |
+| 🚋 **[LinienBlick](https://github.com/n3koBomb/linienblick)** | An early-stage Düsseldorf transit project for documenting experienced ticket inspections by place, time, and line. Exploring GTFS data for route context and future statistics. Public transport has lore; I want structured data. | — |
 | 🌍 **[MIRoKIT](https://github.com/n3koBomb/mirokit)** | A multilingual website for an international culture, games, and creativity project. Working on its UI, media galleries, and content administration with Cloudflare Pages/Workers, D1, and R2. | **[CLICK ME](https://mirokit.com)** |
 | 🌙 **Three.js experiments** | Browser-based 3D and physics experiments, including a moon-landing project with Cannon-es. Gravity: implemented. Landing gently: another discussion. | **[CLICK ME](https://nkodyssee.pages.dev)** |
 
@@ -61,8 +61,6 @@ Also on the learning radar: **TypeScript, React, networking, and automation**. O
 
 I’m **Nikolai**, a curious developer from **Düsseldorf, Germany**.
 
-- 🎓 **Systems integration apprentice at Telefónica Germany** since September 2026 — officially *Fachinformatiker für Systemintegration*.
-> [ I know this has nothing with web development. ]
 - 💻 My biggest coding interest is **web and application development**: useful interfaces, sensible backends, and understanding how the whole thing fits together.
 - 🛠️ My usual playground is **JavaScript, Node.js, Wrangler, Automation**. Three.js is where I go when two dimensions feel suspiciously reasonable.
 - ♿ I care about **readable layouts, accessibility, dark/light themes, and documentation people can actually use**.
